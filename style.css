@@ -1,0 +1,14 @@
+:root{--bg:#f5f1fa;--card:#fff;--ink:#241a38;--mut:#7d7194;--line:#e4dcf0;--a:#7c3aed;--ok:#7c3aed;--bad:#ec4899;--warn:#f59e0b;--code:#f0eaf8}
+[data-theme=dark]{--bg:#120d1e;--card:#1b1430;--ink:#efe8fb;--mut:#9588b0;--line:#2d2347;--a:#a78bfa;--ok:#a78bfa;--bad:#f472b6;--warn:#fbbf24;--code:#150f26}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Sora,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 30px}.brand{display:flex;align-items:center;gap:10px;font:800 22px Sora;letter-spacing:-.02em}.brand svg{color:var(--ink)}
+button,select{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:7px 11px;font:inherit;cursor:pointer}#theme{width:36px;padding:0}
+main{display:grid;grid-template-columns:290px 1fr;gap:18px;padding:0 30px 30px;align-items:start}section{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}h2{font:700 11.5px Sora;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:0 0 12px}h2.gap{margin-top:24px}
+label{display:block;font-size:12.5px;color:var(--mut);margin-top:14px}label select{display:block;width:100%;margin-top:5px;color:var(--ink)}label output{float:right;font:500 12.5px 'Fira Code';color:var(--ink)}input[type=range]{width:100%;accent-color:var(--a);margin:6px 0 0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}.seg button{padding:8px 4px;font-size:13px}.seg button.on{background:var(--a);color:#fff;border-color:var(--a)}.hint{font-size:12px;color:var(--mut);margin:14px 0 0}
+.stats{display:flex;gap:34px;flex-wrap:wrap}.stats div b{display:block;font:800 28px Sora;letter-spacing:-.02em}.stats div small{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.chart{display:flex;align-items:flex-end;gap:2px;height:170px;border-bottom:1px solid var(--line)}.chart div{flex:1;display:flex;flex-direction:column-reverse;height:100%;justify-content:flex-start}.chart i{display:block;background:var(--c)}
+.br{display:grid;grid-template-columns:repeat(60,1fr);gap:2px}.br div{display:grid;gap:2px;grid-template-rows:repeat(4,10px)}.br i{border-radius:2px;background:var(--c)}.br i.f{box-shadow:inset 0 0 0 2.5px var(--card)}
+.leg{display:flex;gap:16px;margin-top:12px;font-size:12px;color:var(--mut);flex-wrap:wrap}.leg b{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px}
+@media(max-width:900px){main{grid-template-columns:1fr;padding:0 14px 20px}}

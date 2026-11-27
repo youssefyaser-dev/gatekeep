@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GateKeep</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M3 23V10a10 10 0 0120 0v13" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 23V11a5 5 0 0110 0v12" fill="none" stroke="var(--a)" stroke-width="3"/></svg>GateKeep</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main>
+<aside class="card"><h2>Limiter</h2><div id="kind" class="seg"></div>
+<label>Traffic<select id="pat"><option value="steady">Steady</option><option value="spike" selected>Spike</option><option value="bursty">Bursty</option><option value="ramp">Ramp up</option></select></label>
+<label>Requests per second <output id="ro"></output><input id="rps" type="range" min="4" max="30" value="10"></label>
+<label>Allowed per second <output id="lo"></output><input id="lim" type="range" min="2" max="40" value="14"></label>
+<label>Burst / capacity <output id="bo"></output><input id="burst" type="range" min="1" max="60" value="20"></label>
+<h2 class="gap">Circuit breaker</h2>
+<label>Failures to open <output id="fo"></output><input id="fails" type="range" min="1" max="10" value="4"></label>
+<label>Cooldown (s) <output id="co"></output><input id="cool" type="range" min="1" max="15" value="5"></label>
+<p class="hint">Backend is down from 15s to 35s.</p></aside>
+<section><div class="card stats" id="stats"></div>
+<div class="card"><h2>Requests per second</h2><div id="chart" class="chart"></div><div class="leg"><span><b style="--c:var(--ok)"></b>allowed</span><span><b style="--c:var(--bad)"></b>blocked</span></div></div>
+<div class="card"><h2>Circuit breaker, backend calls over 60s</h2><div id="br" class="br"></div><div class="leg"><span><b style="--c:var(--ok)"></b>closed</span><span><b style="--c:var(--bad)"></b>open</span><span><b style="--c:var(--warn)"></b>half-open</span><span class="mut">faded = rejected without calling, ringed = call failed</span></div></div></section>
+</main><script type="module" src="app.js"></script></body></html>

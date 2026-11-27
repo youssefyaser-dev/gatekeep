@@ -1,0 +1,1 @@
+{ "name": "gatekeep", "version": "1.0.0", "description": "Rate limiting and resilience toolkit: token bucket, sliding window, fixed window, circuit breaker, weighted balancer and a traffic simulator.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8793" }, "license": "MIT" }
